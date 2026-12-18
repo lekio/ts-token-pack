@@ -1,0 +1,11 @@
+# 1. Ignore everything by default
+*
+
+# 2. Allow essential project files
+!.gitignore
+!LICENSE
+!README.md
+!package.json
+!pnpm-lock.yaml
+!eslint.config.mjs
+!ts-token-pack.ts

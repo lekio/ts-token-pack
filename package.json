@@ -1,0 +1,19 @@
+{
+    "name": "ts-token-pack",
+    "version": "1.0.0",
+    "type": "module",
+    "private": true,
+    "bin": {
+        "ts-token": "./ts-token.ts"
+    },
+    "dependencies": {
+        "typescript": "^6.0.3"
+    },
+    "devDependencies": {
+        "@types/node": "latest",
+        "@eslint/js": "latest",
+        "@stylistic/eslint-plugin": "latest",
+        "typescript-eslint": "latest",
+        "eslint": "latest"
+    }
+}
